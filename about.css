@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+}
+h3,ul,li{
+    display: inline;
+}
+ul{
+    margin-left: 78%;
+}
+li{
+    margin-left: 10px;
+}
+.one:hover,.two:hover,.third:hover{
+    background-color: blanchedalmond;
+    color: black;
+    cursor: pointer;
+}
+.one,.two,.third{
+    color: white;
+    text-decoration: none;
+}
+.box{
+    text-align: center;
+    display: inline-block;
+    border-color: orange;
+    background-color: blanchedalmond;
+    border-radius:10px;
+    border-style: solid;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 3.5%;
+    height: 51%;
+}
+h2{
+    padding-top: 35;
+    text-align: center;
+}
+p{
+    padding-top: 40px;
+    font-size: 17px;
+}
+
+
+
+   
+   
